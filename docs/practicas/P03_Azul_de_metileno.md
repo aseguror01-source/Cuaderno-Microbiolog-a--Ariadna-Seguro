@@ -142,14 +142,14 @@ Esta ruta es una adaptación docente, no una tinción vital validada por el PNT.
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Muestra autorizada / preparación docente teñida / imagen o vídeo / otra; descríbela]
-- **Código o descripción de la muestra/material docente:** [Completa sin incluir datos personales o clínicos]
-- **Reactivo utilizado:** [Nombre, concentración indicada por el centro, lote o referencia si procede]
+- **Nombre y apellidos:** Ariadna Seguro Ruiz
+- **Fecha real de realización:** 01/10/2026
+- **Grupo:** 2 LCB
+- **Pareja de trabajo, si procede:** Trabajo individual
+- **Rol o tarea principal que realizaste:** Observación, registro fotográfico de los materiales/preparaciones e interpretación de imagenes.
+- **Modalidad realmente realizada:** Tinción con azul de metileno (preparación directa y adaptación con centrifugación, según evidencias fotográficas y pauta docente.
+- **Código o descripción de la muestra/material docente:** Muestra/preparación identificada en portaobjetos co código ASR y tubo etiquetado en centrífuga.
+- **Reactivo utilizado:** Solución de azul de metileno (frasco cuentagotas)
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
