@@ -215,9 +215,9 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 - **Archivo previsto:** `../assets/P03/01_preparacion_colorante.jpg`
 - **Texto alternativo:** Preparación autorizada de la solución de azul de metileno.
-- **Pie de foto:** [Describe la pesada y preparación de la solución; registra la concentración final indicada en la etiqueta.]
-- **Control de seguridad o calidad visible:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:** Frasco cuentagotas de vidrio ámbar con etiqueta adhesiva rotulada con azul de metileno, situado en estantería de laboratorio junto a otros frascos de reactivos y recipientes con restos/soluciones azuladas/violáceas; concentración/etiquetado completo y fecha por verificar en el registro del centro
+- **Control de seguridad o calidad visible:** Uso de frasco ámbar y presencia de etiquetado identificativo del colorante en el entorno del laboratorio; conviene asegurar etiqueta completa, vigencia y FDS accesible.
+- **Autoría:** Propia
 - **Imagen del alumnado:** [Añadir aquí después de la práctica o escribe «No aplica» si no preparaste la solución.]
 
 ### Imagen 2 — Proceso de tinción
