@@ -203,7 +203,7 @@ Antes de observar, indica qué diferencia esperas encontrar entre la preparació
 
 Resume qué aportó la tinción a la observación y qué información debe interpretarse con cautela. Indica expresamente si el resultado procede de una ejecución propia, una preparación docente o material audiovisual.
 
-[Escribe aquí el resultado principal.]
+​La tinción con azul de metileno aportó un contraste cromático marcado sobre agregados y elementos visibles frente al fondo, facilitando su localización en el campo microscópico, pero no permite por sí sola una identificación definitiva ni inferir viabilidad o movilidad (especialmente en preparaciones concentradas/centrifugadas), obligando a interpretar con cautela posibles precipitados, burbujas o artefactos.
 
 ## 11. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
