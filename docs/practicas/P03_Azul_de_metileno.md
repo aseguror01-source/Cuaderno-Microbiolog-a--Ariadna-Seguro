@@ -167,7 +167,7 @@ Esta ruta es una adaptación docente, no una tinción vital validada por el PNT.
 
 Antes de observar, indica qué diferencia esperas encontrar entre la preparación en fresco de P02 y la preparación teñida con azul de metileno. Si trabajaste con una imagen o preparación docente, formula la hipótesis a partir de la información disponible.
 
-[Escribe aquí tu hipótesis.]
+​En comparación con la observación en fresco de P02, la adición de azul de metileno aumentará el contraste cromático frente al fondo y facilitará distinguir contornos y agregados o estructuras internas, aunque también puede introducir precipitados o coloración irregular, alterar el aspecto natural y limitar la interpretación del movimiento real o la viabilidad (especialmente si se aplica centrifugación).
 
 ## 9. Controles y resultados de la tinción [ALUMNADO · RELLENABLE · DURANTE]
 
