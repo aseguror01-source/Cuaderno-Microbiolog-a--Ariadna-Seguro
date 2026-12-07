@@ -193,11 +193,11 @@ Antes de observar, indica qué diferencia esperas encontrar entre la preparació
 
 | Aspecto comparado | P02 — Observación de agua estancada mediante preparación en fresco | P03 — Tinción vital directa / preparación concentrada teñida | Interpretación de la diferencia |
 |---|---|---|---|
-| Contraste | [Completa] | [Completa] | [Completa] |
-| Morfología o detalles visibles | [Completa] | [Completa] | [Completa] |
-| Movimiento observado (solo modalidad sin centrifugación) | [Completa] | [Completa] | [Completa] |
-| Facilidad de observación | [Completa] | [Completa] | [Completa] |
-| Limitaciones | [Completa] | [Completa] | [Completa] |
+| Contraste | Depende principalmente de la refracción, diafragma e iluminación sin colorante añadido | Mayor contraste cromático (tonos azules/violetas) en elementos o agregados teñidos frente al fondo | La tinción facilita localizar cúmulos y contornos coloreados, pero puede dejar poco contrastadas estructuras no captantes. |
+| Morfología o detalles visibles | Apariencia sin teñir, más próxima al estado inicial de la muestra | Se destacan agregados coloreados y contornos, pudiendo variar la percepción de detalles internos | El colorante modifica el aspecto visual y puede enmascarar o alterar rasgos delicados. |
+| Movimiento observado (solo modalidad sin centrifugación) | [Completa] | Sin movimiento | En la preparación sin centrifugar (imagen 3) no se observó movimiento, y en cualquier caso debe distinguirse cualquier posible desplazamiento de corrientes, vibraciones o artefactos; en la modalidad centrifugada (imagen 5) no se interpreta movimiento ni viabilidad. |
+| Facilidad de observación | Útil para explorar el campo general sin alteración cromática | Facilita detectar zonas teñidas, aunque exige vigilar precipitados, burbujas y secado | Combinar ambas aproximaciones da una lectura más equilibrada que depender de una sola. |
+| Limitaciones | Menor contraste en estructuras transparentes o poco refringentes | Posibles precipitados/sobretinción, alteración morfológica y no validez para identificación definitiva (ni viabilidad/movilidad si hay centrifugación) | La tinción por sí sola no confirma identidad ni estado fisiológico. |
 
 ### Resultado principal
 
