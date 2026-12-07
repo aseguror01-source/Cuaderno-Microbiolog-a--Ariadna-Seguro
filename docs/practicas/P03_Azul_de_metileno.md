@@ -185,9 +185,9 @@ Antes de observar, indica qué diferencia esperas encontrar entre la preparació
 
 | Campo o elemento observado | Aspecto tras la tinción | ¿Qué detalle permite apreciar? | Limitación o duda |
 |---|---|---|---|
-| [Observación 1] | [Completa] | [Completa] | [Completa] |
-| [Observación 2] | [Completa] | [Completa] | [Completa] |
-| [Observación 3] | [Completa] | [Completa] | [Completa] |
+| Cúmulos / agregados intensamente teñidos (azul/violeta) | Masas irregulares de tonalidad azul intenso a violeta sobre fondo claro | Resalta con claridad la presencia y distribución de agregados o material retenido frente al fondo | No permite identificar taxonómicamente el material; puede corresponder a agregados celulares, detritos o precipitados/acúmulos de colorante. |
+| Estructuras claras redondeadas o elongadas con borde definido | Formas transparentes/refringentes con contorno marcado y contenido granular o hueco aparente en una de las vistas | Destaca su silueta y borde refringente frente al campo teñido | Pueden ser burbujas de aire/gotas u otras estructuras no identificadas; no se confirma identidad biológica ni viabilidad |
+| Fondo y elementos tenues del campo | Fondo claro con trazos/filamentos tenues y pequeñas partículas dispersas | Permite ubicar elementos de mayor contraste en relación con el entorno | Bajo contraste en estructuras finas o poco teñidas; riesgo de confundir artefactos o corrientes con estructuras propias |
 
 ## 10. Comparación con la observación en fresco [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
