@@ -193,13 +193,13 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Identificador de práctica | `P04` |
 | Fecha | 25/11/2026 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen del material o evidencia | [Completa] |
-| Kit, reactivos y lotes o referencias | [Completa] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Agrupamiento | Individual / pareja |
+| Modalidad y origen del material o evidencia | Ejecución real a partir de colonia didáctica autorizada (G3 PAM) con imágenes propias de todo el proceso. |
+| Kit, reactivos y lotes o referencias | Kit de Gram del laboratorio (G3: cristal violeta, Lugol, decolorante, safranina), suero fisiológico estéril y aceite de inmersión. |
+| Controles | Frotis fino y homogéneo, tiempos de tinción/decoloración controlados y lectura nítida sin precipitados a 40x y 100x. |
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones correctoras | [Resume o enlaza al apartado 11] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Ruta de residuos aplicada | Líquidos de tinción a residuos químicos; papel de filtro y absorbente a urbanos; material contaminado a biológicos y vidrio a punzocortantes. |
+| Estado de entrega | Pendiente de revisión |
 ---
