@@ -269,13 +269,13 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 Interpreta los resultados de la tinción usando los controles de calidad, las observaciones y la comparación con P02. Explica qué información se hizo más visible, qué posible artefacto o limitación introdujo el colorante y por qué la tinción no permite por sí sola una identificación definitiva.
 
-[Escribe aquí tu interpretación técnica.]
+​La tinción con azul de metileno aumenta el contraste de determinados elementos frente al fondo claro, haciendo más visibles cúmulos y contornos que pueden pasar desapercibidos o mostrarse con menor contraste en fresco. Sin embargo, el colorante no actúa de forma selectiva para una identificación taxonómica definitiva y puede generar precipitados, tintes irregulares o modificar el aspecto de las estructuras observadas. Asimismo, cuando se aplica centrifugación para concentrar la muestra, se altera la disposición y puede dañarse material frágil, por lo que no es un método válido para inferir movilidad ni viabilidad celular.
 
 ## 14. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo de preparar, observar y comparar la tinción vital directa con azul de metileno. Si realizaste la ruta centrifugada, describe por separado la preparación concentrada y teñida, y menciona sus límites. Sustenta tu conclusión con evidencias concretas.
 
-[Escribe aquí tu conclusión.]
+​Se ha trabajado la práctica P03 — Tinción vital con azul de metileno abordando tanto la preparación/observación teñida como la comparación con la observación en fresco y las consideraciones de la ruta con centrifugación, apoyándose en las evidencias visuales registradas. La tinción mejora el contraste de agregados y contornos visibles, mientras que la preparación concentrada mediante centrifugación concentra elementos pero tiene la limitación estricta de no permitir inferir viabilidad ni movilidad, ni sustituir una identificación confirmada.
 
 ## 15. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -283,36 +283,39 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 
 1. **Procedimiento:** Al preparar o recibir la solución de azul de metileno al 0,5 % p/v, ¿qué comprobaste sobre la pesada, el volumen final de 100 mL, la etiqueta y la FDS? Si no la preparaste, indica quién proporcionó la solución y qué verificaste antes de usarla.
 
-   [Respuesta del alumnado]
+    En la imagen del frasco de azul de metileno se aprecia el envase cuentagotas con rotulado parcial del reactivo; en el laboratorio debe comprobarse siempre la identidad del colorante, su concentración (p. ej., 0,5 % p/v si está autorizada y preparada en matraz aforado de 100 mL), la vigencia/etiqueta y la FDS disponible. Si la solución fue facilitada ya lista por el centro, hay que verificar su etiquetado y autorización docente antes de emplearla. 
 
 2. **Interpretación:** Compara los campos teñidos directo y tras centrifugación (imágenes 3 y 5), si realizaste ambas modalidades. ¿Qué diferencias de contraste o morfología observaste? Contrástalas con el anexo sin convertir la semejanza en una identificación confirmada; no infieras movilidad ni viabilidad tras centrifugar.
 
-   [Respuesta del alumnado]
+   En las capturas microscópicas se observan cúmulos teñidos en tonos azules y violetas sobre un fondo claro, apareciendo estructuras claras redondeadas/elongadas con borde nítido junto a los agregados violáceos. Al contrastar con el anexo de consulta morfológica, cualquier semejanza con formas de agua dulce es meramente orientativa y no confirma especie ni organismo; tras la centrifugación no debe inferirse movilidad ni viabilidad.
 
 3. **Conclusiones:** Comparando la misma muestra en fresco en P02 con la preparación teñida directa de P03, ¿qué información aporta cada modalidad y cuál permitió describir mejor los rasgos observados? Si también centrifugaste, explica qué añadió esa preparación y qué limitación tuvo. Sustenta la conclusión con tus evidencias reales.
 
-   [Respuesta del alumnado]
+   Frente a la observación en fresco de P02, la tinción de P03 aporta contraste cromático para localizar agregados y delimitar contornos, mientras que en fresco se evita la alteración por colorante y se observa la muestra sin ese tinte. La centrifugación concentra elementos en la fracción recuperada, pero limita la interpretación fisiológica (sin inferir viabilidad ni movimiento) y exige extremar la precaución frente a artefactos y rotura/daño de estructuras. 
 
 4. **Aprendizaje y transferencia:** ¿En qué situación elegirías observar la muestra sin tinción y sin centrifugar, sin tinción y centrifugada, teñida y sin centrifugar, o teñida y centrifugada? Justifica cada elección según el objetivo de observación y las limitaciones de la muestra; en la preparación centrifugada no infieras movilidad ni viabilidad.
 
-   [Respuesta del alumnado]
+   - Sin tinción y sin centrifugar: para una primera aproximación rápida al estado natural de la muestra y su dinámica/movimiento real sin añadir colorante ni concentrar.
+   - Sin tinción y centrifugada: cuando interesa concentrar partículas o sedimentos presentes en baja proporción evitando introducir colorante, sin inferir viabilidad ni movilidad.
+   - Teñida y sin centrifugar: cuando se busca aumentar el contraste en muestra fresca sin someterla a centrifugación ni concentrar previamente.
+   - Teñida y centrifugada: únicamente cuando el protocolo docente lo autorice para concentrar y teñir una fracción concreta, sabiendo que no permite inferir viabilidad ni movilidad ni confirmar identificación.
 
 ## 16. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 01/10/2026 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de la muestra o evidencia | [Completa] |
-| Reactivo y lote o referencia | [Completa] |
+| Agrupamiento | Individual / pareja |
+| Modalidad y origen de la muestra o evidencia | Tinción con azul de metileno y preparación concentrada/centrifugada; fotografias propias. |
+| Reactivo y lote o referencia | Azul de metileno. |
 | Controles | [Resume o enlaza al apartado 9.1] |
 | Resultado | [Resume o enlaza al apartado 10] |
 | Interpretación | [Resume o enlaza al apartado 13] |
 | Incidencias y acciones correctoras | [Resume o enlaza al apartado 12] |
-| Ruta de residuos aplicada | [Completa] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Ruta de residuos aplicada | ​Vidrio (portaobjetos y cubreobjetos) en contenedor de objetos cortopunzantes; restos de colorante (azul de metileno), muestra y material utilizado gestionados según la ruta de residuos del centro y la FDS del reactivo, con limpieza final del puesto e higiene de manos. |
+| Estado de entrega | Pendiente de revisión |
 
 ## Referencia técnica
 
