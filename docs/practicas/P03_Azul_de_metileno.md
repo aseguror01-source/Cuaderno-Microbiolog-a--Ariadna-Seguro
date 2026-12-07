@@ -224,38 +224,38 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 - **Archivo previsto:** `../assets/P03/02_proceso_tincion.jpg`
 - **Texto alternativo:** Aplicación del azul de metileno a la muestra en el portaobjetos.
-- **Pie de foto:** [Describe la aplicación del colorante y la preparación del portaobjetos.]
-- **Medida de seguridad o calidad que demuestra:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:** Portaobjetos de vidrio con cubreobjetos cuadrado colocado sobre una preparación de tonalidad azulada uniforme, listo para observación microscópica
+- **Medida de seguridad o calidad que demuestra:** Rotulación del portaobjetos sin datos personales y cobertura con cubreobjetos de forma compacta en la zona de observación.
+- **Autoría:** Propia
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 3 — Campo microscópico teñido sin centrifugación
 
 - **Archivo previsto:** `../assets/P03/03_campo_tenido_sin_centrifugacion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación teñida sin centrifugación.
-- **Pie de foto:** [Describe el campo y registra el aumento utilizado.]
-- **Rasgo observado y limitación:** [Completa; evita identificar organismos sin evidencia suficiente]
-- **Autoría:** [Propia / compartida con tu pareja]
+- **Pie de foto:** Composición de dos campos microscópicos en campo claro con agregados irregulares de color azul y violeta dispersos sobre un fondo claro con tenues trazos/filamentos; aumento utilizado: 40X
+- **Rasgo observado y limitación:** Se distinguen cúmulos intensamente coloreados con buen contraste frente al fondo, pero no es posible identificar organismos ni determinar su naturaleza exacta solo con esta tinción (puede haber agregados o precipitados de colorante). 
+- **Autoría:** Propia
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 4 — Proceso de centrifugación
 
 - **Archivo previsto:** `../assets/P03/04_proceso_centrifugacion.jpg`
 - **Texto alternativo:** Tubo y centrífuga durante la preparación concentrada.
-- **Pie de foto:** [Indica el equipo y los parámetros validados por el centro; fotografía solo si está permitido y sin datos identificativos.]
-- **Control de seguridad o calidad visible:** [Completa]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó centrifugación.]
+- **Pie de foto:** Centrifugación de 2 tubos para observar el agua centrifugada.
+- **Control de seguridad o calidad visible:** Rotor accesible con tapa abierta y alojamiento identificado; debe verificarse siempre el equilibrado simétrico de cargas, el cierre correcto y la detención completa antes de manipular.
+- **Autoría:** Compartida con tu pareja
+- **Modalidad no realizada:** Modalidad realizada
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ### Imagen 5 — Campo microscópico teñido con centrifugación
 
 - **Archivo previsto:** `../assets/P03/05_campo_tenido_con_centrifugacion.jpg`
 - **Texto alternativo:** Campo microscópico de la preparación teñida tras centrifugación.
-- **Pie de foto:** [Describe el campo, identifica la fracción observada y registra el aumento.]
-- **Rasgo observado y limitación:** [Completa; no infieras movilidad ni viabilidad tras la concentración.]
-- **Autoría:** [Propia / compartida con tu pareja]
-- **Modalidad no realizada:** [Escribe «No aplica» y explica el motivo, si no se realizó esta preparación.]
+- **Pie de foto:** Composición de dos campos microscópicos tras centrifugación y tinción: en el campo superior se observan formas redondeadas/elongadas claras de contorno definido junto a cúmulos azul-violáceos, y en el inferior un agregado violeta central con borde de estructura clara en la esquina inferior; Aumento utilizado: 40X
+- **Rasgo observado y limitación:** Destacan los contrastes entre zonas claras de borde marcado y agregados violáceos, pero tras la concentración/centrifugación no debe inferirse movilidad ni viabilidad, ni confirmar identidad taxonómica.
+- **Autoría:** Propia
+- **Modalidad no realizada:** Modalidad realizada
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
 
 ## 12. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
