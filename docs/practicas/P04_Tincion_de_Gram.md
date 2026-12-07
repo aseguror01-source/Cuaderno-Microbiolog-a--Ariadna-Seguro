@@ -113,53 +113,54 @@ Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia c
 ### Imagen 1 — Colonia didáctica asignada
 **Archivo previsto:** `../assets/P04/colonia_didactica_asignada_01.jpg`
 ![Colonia didáctica asignada para la tinción de Gram](../assets/P04/colonia_didactica_asignada_01.jpg)
-**Pie de foto técnico:** [Describe la colonia y añade su código docente, sin datos sensibles.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja / material docente autorizado]
+**Pie de foto técnico:** Placa de Petri con el cultivo de la colonia didáctica asignada (G3 PAM), dispuesta en la zona de trabajo junto al asa de siembra y el mechero Bunsen para realizar la toma de muestra en condiciones asépticas.<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 2 — Preparación del frotis
 **Archivo previsto:** `../assets/P04/preparacion_frotis_desde_colonia_02.jpg`
 ![Preparación del frotis a partir de la colonia didáctica](../assets/P04/preparacion_frotis_desde_colonia_02.jpg)
-**Pie de foto técnico:** [Describe la preparación real del frotis y el paso de fijación aplicado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Preparación de los frotis mediante emulsión de una pequeña porción de colonia en una gota de suero fisiológico estéril y extensión en capa fina sobre los portaobjetos para su secado completo al aire y posterior fijación por calor.<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 3 — Aplicación de colorantes y mordiente
 **Archivo previsto:** `../assets/P04/aplicacion_colorante_y_lugol_03.jpg`
 ![Aplicación del colorante primario y Lugol en el puente de tinción](../assets/P04/aplicacion_colorante_y_lugol_03.jpg)
-**Pie de foto técnico:** [Describe la fase de tinción que realmente se observa.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Fase inicial de tinción sobre el puente colocado en el cristalizador de recogida: aplicación del colorante primario cristal violeta (arriba) y posterior adición del mordiente Lugol tras el lavado con agua destilada (abajo).<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 4 — Decoloración y contraste
 **Archivo previsto:** `../assets/P04/decoloracion_y_safranina_04.jpg`
 ![Decoloración y aplicación del colorante de contraste en la tinción de Gram](../assets/P04/decoloracion_y_safranina_04.jpg)
-**Pie de foto técnico:** [Describe la decoloración y/o el contraste sin anticipar el resultado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Etapa de diferenciación y contraste en el puente de tinción: aplicación controlada del reactivo decolorante (arriba) seguida del lavado con agua y adición del colorante de contraste safranina (abajo).<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 5 — Campo microscópico de la preparación teñida a 40x
 **Archivo previsto:** `../assets/P04/campo_microscopico_40x_05.jpg`
 ![Campo microscópico de la preparación teñida a 40x](../assets/P04/campo_microscopico_40x_05.jpg)
-**Pie de foto técnico:** [Describe el campo y registra el objetivo y el aumento observado.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Campo microscópico observado con el objetivo de 40x (aumento total de 100x, sin aceite de inmersión), en el que se aprecia una abundante población homogénea de bacterias de morfología bacilar teñidas de color violeta.<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 6 — Campo microscópico de la preparación teñida a 100x
 **Archivo previsto:** `../assets/P04/campo_microscopico_100x_06.jpg`
 ![Campo microscópico de la preparación teñida a 100x](../assets/P04/campo_microscopico_100x_06.jpg)
-**Pie de foto técnico:** [Describe el campo y registra el objetivo, el aumento y si utilizaste aceite de inmersión.]<br>
-**Autoría y procedencia:** [Propia / compartida con la pareja]
+**Pie de foto técnico:** Campo microscópico observado con el objetivo de 100x utilizando aceite de inmersión (aumento total de 100x), donde se distinguen con nitidez bacilos Gram positivos (violetas) dispuestos de forma aislada, en parejas y en largas cadenas.<br>
+**Autoría y procedencia:** Propia
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | No aplica | No aplica | No, ya que no existieron incidencias |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 Interpreta la morfología, disposición y reacción tintorial observadas. Explica si los controles permiten aceptar la práctica, qué efecto tendría una sobredecoloración o una decoloración insuficiente y por qué el resultado no equivale a una identificación definitiva de especie.
 
-[Escribe aquí tu interpretación técnica.]
+​En la observación microscópica a 40x y 100x con aceite de inmersión se identifican bacterias con morfología bacilar (bastones alargados), dispuestas de manera aislada, en parejas y formando cadenas largas. Todas las células presentan una reacción Gram positiva, ya que conservaron el complejo cristal violeta-Lugol tras la decoloración y se observan de color violeta intenso.
+La preparación es técnicamente válida porque presenta una coloración homogénea, sin precipitados de colorante y con buena definición celular. Si se hubiera producido una sobredecoloración, el alcohol habría extraído el cristal violeta de la pared celular y los bacilos habrían tomado la safranina, apareciendo erróneamente como Gram negativos (rosados) o Gram variables. Por el contrario, una decoloración insuficiente habría impedido decolorar posibles bacterias Gram negativas, generando falsos positivos. Finalmente, esta observación permite clasificar la cepa de forma orientativa como bacilos Gram positivos, pero no equivale a una identificación definitiva de especie, ya que existen múltiples géneros y especies con la misma morfología y reacción tintorial que requieren pruebas bioquímicas posteriores.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 Valora razonadamente en qué medida el procedimiento aplicado y el resultado obtenido permitieron alcanzar el objetivo de realizar una tinción de Gram interpretable. Apoya la valoración en tus evidencias e indica una limitación relevante.
 
-[Escribe aquí tu conclusión.]
+​El procedimiento seguido permitió alcanzar el objetivo de obtener una tinción de Gram nítida e interpretable, como evidencian las capturas microscópicas a 40x y 100x (Imágenes 5 y 6), donde se distingue claramente la morfología bacilar, la agrupación en cadenas y la reacción Gram positiva. Como limitación relevante, la tinción de Gram únicamente aporta información morfológica y tintorial orientativa, por lo que no permite confirmar el género o la especie exacta sin realizar cultivos selectivos o pruebas bioquímicas complementarias.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con datos, observaciones o imágenes incluidas en tu cuaderno.
@@ -190,7 +191,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 25/11/2026 |
 | UD / RA / CE | `UD2 / RA02 / CE02.a–CE02.g` |
 | Agrupamiento | [Individual / pareja; especifica] |
 | Modalidad y origen del material o evidencia | [Completa] |
