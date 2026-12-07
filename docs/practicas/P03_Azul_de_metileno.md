@@ -262,7 +262,8 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 
 | Incidencia, error o duda detectada | Posible causa | Medida correctora aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe “No se detectaron incidencias”] | [Completa] | [Completa] | [Sí / No; explica] |
+| Presencia de agregados/cúmulos azul-violetas y estructuras claras redondeadas/alargadas en el campo microscópico | Acúmulo de colorante/partículas, formación de burbujas al colocar el cubreobjetos o efecto de manipulación/centrifugación | Comparar distintos planos y zonas del campo, bajar el cubreobjetos suavemente desde un borde sin atrapar aire y evitar interpretar artefactos o precipitados como organismos | Parcialmente; obliga a discriminar entre estructuras biológicas, detritos y artefactos ópticos/de tinción. |
+| Etiqueta del frasco de azul de metileno parcialmente legible o incompleta en la vista | Desgaste o recorte del rotulado en la etiqueta adhesiva | Verificar siempre la etiqueta completa, concentración, caducidad y FDS del reactivo en el laboratorio antes de usarlo. | No si el reactivo estaba verificado y vigente por el centro; sí si faltara trazabilidad o seguridad. |
 
 ## 13. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
