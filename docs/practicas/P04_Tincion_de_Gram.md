@@ -73,14 +73,14 @@ La tinción de Gram comprende colorante primario, mordiente, decoloración, cont
 ---
 # Tu cuaderno de prácticas
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o escribe “Trabajo individual”]
-- **Rol o tarea principal que realizaste:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Ejecución real con colonia autorizada / alternativa docente; describe cuál]
-- **Código de cepa y colonia asignada:** [Registra el código docente, medio/origen conocido y fecha de lectura; no inventes datos]
-- **Kit de Gram utilizado:** [Fabricante o referencia, lote y caducidad disponibles]
+- **Nombre y apellidos:** Ariadna Seguro Ruiz
+- **Fecha real de realización:** 25/11/2026
+- **Grupo:** 2 LCB, G3 PAM.
+- **Pareja de trabajo, si procede:** Miriam García y Paula Escobar
+- **Rol o tarea principal que realizaste:** Realización de la secuencia de tinción de Gram en el puente de tinción y observación microscópica a 40x y 100x.
+- **Modalidad realmente realizada:** Ejecución real a partir de colonias de cepas didácticas autorizadas en placa de Petri de G3.
+- **Código de cepa y colonia asignada:** Cepa didáctica codificada como G3 PAM (cultivo previo en placa de Petri).
+- **Kit de Gram utilizado:** Kit de tinción de Gram del laboratorio (frascos etiquetados para G3: cristal violeta, Lugol, decolorante y safranina)
   
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
