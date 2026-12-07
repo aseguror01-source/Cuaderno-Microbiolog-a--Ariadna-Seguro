@@ -158,10 +158,10 @@ Esta ruta es una adaptación docente, no una tinción vital validada por el PNT.
 | Comprobación | Registro |
 |---|---|
 | Autorización o modalidad segura de la muestra | [Completa] |
-| FDS y estado del reactivo | [Completa] |
-| EPI y medidas de seguridad aplicadas | [Completa] |
-| Estado del portaobjetos y cubreobjetos | [Completa] |
-| Aumento(s) utilizado(s) | [Completa] |
+| FDS y estado del reactivo | Frasco ámbar con cuentagotas etiquetado (azul de metileno). Correcto |
+| EPI y medidas de seguridad aplicadas | Bata, guantes y gestión de residuos. |
+| Estado del portaobjetos y cubreobjetos | Portaobjetos de vidrio, rotulado, con cubreobjetos sobre la zona teñida |
+| Aumento(s) utilizado(s) | 4X,10X y 40X |
 
 ### 8.2 Hipótesis de comparación
 
