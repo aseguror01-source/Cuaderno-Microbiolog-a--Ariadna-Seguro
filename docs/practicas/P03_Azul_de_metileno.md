@@ -175,11 +175,11 @@ Antes de observar, indica qué diferencia esperas encontrar entre la preparació
 
 | Control o criterio | Evidencia observada | ¿Resultado válido? | Justificación |
 |---|---|---|---|
-| Reactivo correctamente identificado y apto para uso | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Preparación sin burbujas o artefactos limitantes | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Contraste suficiente para la observación | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Enfoque e iluminación adecuados | [Completa] | [Sí / No / Parcialmente] | [Completa] |
-| Gestión correcta de residuos y limpieza | [Completa] | [Sí / No / Parcialmente] | [Completa] |
+| Reactivo correctamente identificado y apto para uso | Frasco ámbar con etiqueta manual parcial (Azul de metileno) en estante de laboratorio | Parcialmente | Conviene comprobar etiqueta completa, concentración, fecha/vigencia y FDS del centro antes de darlo por plenamente válido |
+| Preparación sin burbujas o artefactos limitantes | Portaobjetos con cubreobjetos y gota azulada; en campos microscópicos se aprecian acúmulos coloridos y, en una de las capturas, estructuras redondeadas/alargadas claras compatibles con burbujas o artefactos | Parcialmente | Se observan zonas legibles del campo, pero existen agregados/precipitados de colorante y posibles burbujas que deben discriminar se de estructuras biológicas |
+| Contraste suficiente para la observación | Tinte azul/violeta sobre fondo claro en el portaobjetos y en las vistas microscópicas | Sí | El colorante destaca cúmulos y partículas frente al fondo claro, aunque con zonas de intensidad desigual. |
+| Enfoque e iluminación adecuados | Campos circulares iluminados con enfoque aceptable en los acúmulos principales y bordes | Parcialmente | Algunos elementos centrales están enfocados, mientras que parte del fondo o bordes presentan ligera falta de nitidez o variación cromática. |
+| Gestión correcta de residuos y limpieza | Portaobjetos desechado en contenedor de objetos punzantes y cortante; Limpieza correcta de mesa de trabajo. | Sí | ​Se eliminó el vidrio usado en el contenedor específico de objetos cortopunzantes para evitar cortes o pinchazos y se limpió la mesa al finalizar para retirar posibles restos de colorante o muestra, cumpliendo las medidas de bioseguridad y orden del puesto. |
 
 ### 9.2 Registro de hallazgos
 
