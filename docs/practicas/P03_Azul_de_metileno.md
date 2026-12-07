@@ -157,7 +157,7 @@ Esta ruta es una adaptación docente, no una tinción vital validada por el PNT.
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad segura de la muestra | [Completa] |
+| Autorización o modalidad segura de la muestra | Muestra de agua de un pantano natural recolectada en un tubo Falcon esteril bajo pautas de bioseguridad de nivel 1 |
 | FDS y estado del reactivo | Frasco ámbar con cuentagotas etiquetado (azul de metileno). Correcto |
 | EPI y medidas de seguridad aplicadas | Bata, guantes y gestión de residuos. |
 | Estado del portaobjetos y cubreobjetos | Portaobjetos de vidrio, rotulado, con cubreobjetos sobre la zona teñida |
