@@ -103,9 +103,9 @@ Enumera los materiales y equipos previstos para teñir colonias autorizadas. Inc
 Registra la ejecución real o la alternativa asignada. Anota la cepa y colonia codificadas, kit empleado, tiempos y parámetros autorizados, configuración microscópica, controles, reacción, morfología y limitaciones. No completes datos no disponibles.
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [No previstos para la tinción; escribe «No aplica» salvo que las condiciones autorizadas requieran alguno] |
-| Configuración de equipos (si procede) | [Microscopio, objetivos usados, aceite de inmersión si procede y ajustes relevantes] |
-| Características del producto o resultado final | [Código de cepa/colonia, aspecto del frotis, secuencia y tiempos aplicados, controles, reacción tintorial, morfología y limitaciones] |
+| Cálculos (si procede) | No aplica |
+| Configuración de equipos (si procede) | Microscopio óptico de campo claro; observación iniciada a menor aumento, lectura a 40x en seco y detalle final a 100x con aceite de inmersión. |
+| Características del producto o resultado final | Cepa/colonia: G3 PAM. Aspecto del frotis: Capa fina y homogénea extendida en portaobjetos, secada al aire y fijada por calor. Secuencia: Cristal violeta, lavado con agua destilada, Lugol, lavado, decolorante con tiempo controlado, lavado y contraste con safranina. Reacción tintorial: Positiva (coloración violeta/púrpura intensa al retener el cristal violeta). Morfología: Bacilos alargados dispuestos de forma aislada, en parejas y formando largas cadenas o filamentos. Limitaciones: La morfología bacilar observada difiere de Staphylococcus (cocos) anotado inicialmente en la verificación, por lo que no se identifica especie y se requiere confirmación bioquímica. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 > Añade entre cinco y ocho imágenes propias de las fases realizadas y autorizadas. No incluyas rostros, datos personales ni etiquetas sensibles. Si alguna imagen procede de material docente o de una alternativa, identifica su origen y no la presentes como ejecución propia.
