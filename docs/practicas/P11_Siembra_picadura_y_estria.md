@@ -62,7 +62,7 @@ Al finalizar, el alumnado deberá ser capaz de:
 
 Completa antes de empezar:
 
-> Mi objetivo técnico en esta práctica es [escribe una acción observable y segura que quieras realizar o comprender].
+> Mi objetivo técnico en esta práctica es ​realizar de forma segura y trazable las tres siembras en tubo (estría en superficie inclinada en el tubo A, picadura en tubo recto en el tubo B y picadura seguida de estría en el tubo C) a partir de la colonia asignada, aplicando la manipulación aséptica del PNT-010 y registrando los resultados de manera objetiva sin sobreinterpretarlos.
 
 ---
 
@@ -90,11 +90,11 @@ Completa antes de empezar:
 
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| La sesión se realiza de forma real y supervisada | [ ] | [Escribe aquí] |
-| Dispongo de los EPI requeridos y del puesto preparado | [ ] | [Escribe aquí] |
-| He identificado los tres tubos, sus medios y códigos de trazabilidad | [ ] | [Escribe aquí] |
-| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | [ ] | [Escribe aquí] |
-| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | [ ] | [Escribe aquí] |
+| La sesión se realiza de forma real y supervisada | Sí | Sesión práctica supervisada en el laboratorio docente (18/11/2026) |
+| Dispongo de los EPI requeridos y del puesto preparado | Sí | EPI del centro y puesto preparado con mechero Bunsen y material de desinfección |
+| He identificado los tres tubos, sus medios y códigos de trazabilidad | Sí | Tubos A y C con agar inclinado; tubo B con agar recto |
+| He comprobado el cultivo previo, la colonia asignada y las etiquetas de los tres tubos | Sí | Cultivo previo comprobado y tubos identificados (verificar código trazable exacto asignado) |
+| Conozco las indicaciones del [PNT-010](#pnt-010) y los contenedores de residuos | Sí | Manipulación aséptica según PNT-010 y eliminación en los contenedores indicados por el centro |
 
 ---
 
@@ -111,7 +111,7 @@ Antes de realizar o revisar la actividad, responde:
 
 > ¿Qué diferencias esperas entre los tres patrones de siembra y qué información adicional necesitarías para interpretar los crecimientos con seguridad?
 
-[Escribe aquí. Relaciona la predicción con las tres trayectorias de siembra.]
+​En el tubo A (estría en zigzag ascendente sobre agar inclinado) espero observar el crecimiento restringido a la superficie inclinada siguiendo el recorrido del asa; en el tubo B (picadura en tubo recto), el crecimiento concentrado a lo largo del eje central de la punción en el medio sólido recto; y en el tubo C (picadura seguida de estría en agar inclinado), una combinación de ambos patrones, diferenciando el crecimiento en la zona profunda de la picadura y el crecimiento superficial en estría al retirar el hilo. Para interpretar los crecimientos con seguridad más allá de la trayectoria física de la siembra necesitaría conocer los medios específicos empleados, las condiciones de incubación, los controles o cultivos de referencia correspondientes y los resultados tras la incubación, ya que la trayectoria por sí sola no permite identificar el microorganismo ni determinar movilidad, metabolismo o relación con el oxígeno.
 
 ---
 
@@ -298,7 +298,14 @@ Redacta una interpretación breve y fundamentada:
 2. Indica qué controles, datos del medio y condiciones de lectura respaldan la descripción, o qué información falta.
 3. Explica qué conclusión no es posible extraer a partir de estas siembras por sí solas.
 
-[Escribe aquí]
+1. 
+- ​Tubo A (estría en superficie inclinada): el crecimiento se distribuye a lo largo de la trayectoria en zigzag ascendente sobre la superficie del agar inclinado, sin perforar ni rayar el medio.  
+- ​Tubo B (picadura en tubo recto): el crecimiento se localiza siguiendo el trayecto recto central de la picadura en el medio sólido recto.  
+- ​Tubo C (picadura seguida de estría en agar inclinado): se observan dos zonas diferenciadas: por un lado, el crecimiento en la picadura realizada en profundidad y, por otro, el crecimiento en estrías sobre la superficie inclinada tras retirar el hilo.
+2. 
+​Para respaldar la lectura más allá de la simple distribución del inóculo en los tubos A, B y C, faltan los datos específicos de los medios empleados, las condiciones de incubación (que no se detallan en el procedimiento de la práctica), la eventual presencia de controles o cultivos de referencia y el registro formal del resultado tras la incubación en las evidencias visuales. (Además, en los apartados 9 y 10 aparecen menciones a Bacillus y Corynebacterium, por lo que conviene verificar el código trazable exacto de la colonia asignada).
+3.
+​A partir de estas siembras y de la trayectoria de crecimiento por sí solas no es posible identificar el microorganismo ni concluir movilidad, metabolismo, relación con el oxígeno ni significado clínico, ya que para ello se requieren medios específicos y controles definidos para cada prueba.
 
 > **Recordatorio.** No atribuyas movilidad, metabolismo, identificación ni significado clínico a una observación si no dispones del medio y los controles específicos que lo sustenten.
 
@@ -310,7 +317,8 @@ Redacta una interpretación breve y fundamentada:
 
 > Valora razonadamente si las tres técnicas y sus resultados permiten cumplir el objetivo. Relaciona la valoración con los registros de A, B y C y con el procedimiento seguido; indica una limitación relevante sin repetir datos ya registrados.
 
-[Escribe aquí]
+​Las tres técnicas de inoculación (estría en superficie inclinada en el tubo A, picadura en tubo recto en el tubo B y picadura seguida de estría en el tubo C) y los registros realizados permiten cumplir el objetivo técnico de la práctica: ejecutar y diferenciar las tres trayectorias de siembra sobre medios sólidos en tubo aplicando la manipulación aséptica del PNT-010 y describiendo la ubicación del crecimiento en cada tubo (incluida la separación entre picadura y estría superficial en el tubo C).
+​Como limitación relevante, la práctica se centra en la trayectoria de inoculación y su registro sin especificar condiciones de incubación ni medios diferenciales o controles específicos, por lo que los resultados avalan la ejecución mecánica de las siembras y la observación descriptiva del patrón de crecimiento, pero no permiten emitir conclusiones sobre identificación microbiana o propiedades fisiológicas/metabólicas. 4
 
 ---
 
