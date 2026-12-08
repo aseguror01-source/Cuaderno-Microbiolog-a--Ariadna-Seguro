@@ -188,7 +188,7 @@ En los tres procedimientos, mantén la manipulación aséptica y la apertura/cie
 | Técnica asignada al tubo C | Picadura seguida de estría |
 | Cultivo previo y colonia asignada | [Código autorizado comunicado por el docente] |
 | Medio y disposición de cada tubo | A: medio sólido inclinado; B: medio sólido recto; C: medio sólido inclinado |
-| Controles o comparación docente | [Indica control previsto o «No aplica»] |
+| Controles o comparación docente | No aplica |
 | Límite de lectura indicado para la sesión | [Escribe aquí] |
 
 ### [ALUMNADO · RELLENABLE] Decisión de seguridad
