@@ -237,44 +237,44 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 ### Imagen 1 — Cultivo o colonias que se van a sembrar
 
 **Evidencia:** [Inserta aquí la fotografía autorizada de la colonia asignada, sin datos sensibles.]<br>
-**Pie de foto técnico:** [Describe el cultivo y señala la colonia seleccionada.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Cultivo de Corynebacterium en placa agar nutritivo.<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada de la realización de la estría en el agar inclinado.]<br>
-**Pie de foto técnico:** [Describe la trayectoria realizada sobre la superficie.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Se deposita el inóculo en la parte inferior de la superficie y se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada de la realización de la picadura en el medio sólido recto.]<br>
-**Pie de foto técnico:** [Describe la trayectoria de entrada y retirada del hilo.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada de la técnica combinada en el agar inclinado.]<br>
-**Pie de foto técnico:** [Describe por separado la picadura y la estría superficial.]<br>
-**Autoría y procedencia:** [Propia / fotografía docente autorizada / material de referencia]
+**Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.Se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.<br>
+**Autoría y procedencia:** Propia
 
 ### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada del tubo A tras la incubación indicada.]<br>
-**Pie de foto técnico:** [Describe el crecimiento observado en la superficie inclinada o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** [Escribe aquí]
+**Pie de foto técnico:** Se observa el crecimiento en forma de estrías.<br>
+**Qué demuestra y qué no permite concluir:** Se observa el crecimiento en forma de estrías.
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada del tubo B tras la incubación indicada.]<br>
-**Pie de foto técnico:** [Describe el crecimiento observado en la trayectoria de picadura o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** [Escribe aquí]
+**Pie de foto técnico:** Se observa el crecimiento de la bacteria en el lugar donde se realizo la picadura.<br>
+**Qué demuestra y qué no permite concluir:** Crecimiento de bacterias en picadura.
 
 ### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
 
 **Evidencia:** [Inserta aquí la fotografía autorizada del tubo C tras la incubación indicada.]<br>
-**Pie de foto técnico:** [Describe por separado el crecimiento en profundidad y en la superficie inclinada, o indica que no se observa.]<br>
-**Qué demuestra y qué no permite concluir:** [Escribe aquí]
+**Pie de foto técnico:** Se observa crecimiento tanto en la picadura como en las estrías que se realizan posteriormente al sacar la picadura.<br>
+**Qué demuestra y qué no permite concluir:** Crecimiento de bacterias en picadura
 
 ---
 
