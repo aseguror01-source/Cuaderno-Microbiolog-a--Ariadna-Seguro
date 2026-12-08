@@ -32,7 +32,7 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 | Grupo / pareja de trabajo | Miriam García y Paula Escobar |
 | Fecha de realización | 18/11/2026 |
 | Fecha de lectura o revisión | 24/11/2026 |
-| Rol desempeñado | [Operador/a, observador/a, registrador/a u otro] |
+| Rol desempeñado | Realización de picaduras en mis tubos |
 | Modalidad de trabajo | Ejecución real supervisada en el laboratorio docente |
 | Cultivo previo y colonia asignada | [Código trazable autorizado; no añadas datos sensibles] |
 | Códigos de los tubos A, B y C | [Escribe aquí, sin datos sensibles] |
