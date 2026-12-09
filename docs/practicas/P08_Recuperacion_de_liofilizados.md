@@ -266,6 +266,6 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Interpretación | [12.Interpretación técnica](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias, medidas y escalado | [11.Incidencias, errores y medidas correctoras](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P08_Recuperacion_de_liofilizados.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos o devolución del material | Residuos urbanos o asimilables a urbanos: papel de filtro. Residuos biológicos: algodón de las cepas, placas de Petri y restos de ampollas con el polvo de las cepas bacterianas. |
-| Estado de entrega | Pendiente de revisión |
+| Estado de entrega | Entregada |
 
 ---
