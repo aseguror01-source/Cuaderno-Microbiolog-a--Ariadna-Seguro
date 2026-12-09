@@ -122,7 +122,7 @@ Esta alternativa resulta útil si se quiere reservar parte del liófilo seco par
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Ariadna Seguro Ruiz
-- **Fecha real de realización:** 20/10/2026
+- **Fecha real de realización:** 28/10/2026
 - **Grupo:** 2 LCB
 - **Pareja o equipo, si procede:** Trabajo individual - Trabajo en pareja
 - **Rol o tarea principal que realizaste:** Realización de suspensión de cepa en caldo BHI.
