@@ -364,7 +364,7 @@ Redacta una interpretación breve y fundamentada:
 | Procedimiento técnico consultado | PNT-010. Manipulación aséptica en bacteriología, v1.2 (#pnt-010) |
 | Control o referencia utilizada | Imagenes pegadas en el ejercicio 10 |
 | Ruta de residuos o cierre de actividad | ​Eliminación de residuos en los contenedores indicados por el centro según el PNT-010, desinfección del puesto de trabajo y cierre de la sesión sin incidencias |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Autoevaluación | Logrado |
 
 ---
 
