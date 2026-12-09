@@ -236,6 +236,7 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ### Imagen 1 — Cultivo o colonias que se van a sembrar
 
+![Lectura macroscópica](../assets/P11/cultivo_o_colonias_que_se_van_a_sembrar_01.jpg)
 **Evidencia:** [Inserta aquí la fotografía autorizada de la colonia asignada, sin datos sensibles.]<br>
 **Pie de foto técnico:** Cultivo de Corynebacterium en placa agar nutritivo.<br>
 **Autoría y procedencia:** Propia
