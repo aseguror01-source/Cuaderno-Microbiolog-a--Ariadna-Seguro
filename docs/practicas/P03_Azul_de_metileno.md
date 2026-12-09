@@ -320,7 +320,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Interpretación | [13.Interpretación_técnica](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P03_Azul_de_metileno.md#13-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones correctoras | [12.Incidencias errores y medidas correctoras](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P03_Azul_de_metileno.md#12-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos aplicada | ​Vidrio (portaobjetos y cubreobjetos) en contenedor de objetos cortopunzantes; restos de colorante (azul de metileno), muestra y material utilizado gestionados según la ruta de residuos del centro y la FDS del reactivo, con limpieza final del puesto e higiene de manos. |
-| Estado de entrega | Pendiente de revisión |
+| Estado de entrega | Entregada |
 
 ## Referencia técnica
 
