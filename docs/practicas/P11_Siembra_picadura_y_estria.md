@@ -236,25 +236,28 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ### Imagen 1 — Cultivo o colonias que se van a sembrar
 
-![Lectura macroscópica](../assets/P11/cultivo_o_colonias_que_se_van_a_sembrar_01.jpg)
+![Cultivo_o_colonias_que_se_van_a_sembrar](../assets/P11/cultivo_o_colonias_que_se_van_a_sembrar_01.jpg)
 **Evidencia:** [Inserta aquí la fotografía autorizada de la colonia asignada, sin datos sensibles.]<br>
 **Pie de foto técnico:** Cultivo de Corynebacterium en placa agar nutritivo.<br>
 **Autoría y procedencia:** Propia
 
 ### Imagen 2 — Siembra en estría en superficie inclinada (tubo A)
 
+![Siembra_en_estría_en_superficie_inclinada_tubo_A](../assets/P11/siembra_en_estría_en_superficie_inclinada_02.jpg)
 **Evidencia:** [Inserta aquí la fotografía autorizada de la realización de la estría en el agar inclinado.]<br>
 **Pie de foto técnico:** Se deposita el inóculo en la parte inferior de la superficie y se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.<br>
 **Autoría y procedencia:** Propia
 
 ### Imagen 3 — Siembra en picadura en tubo recto (tubo B)
 
+![Siembra_en_estría_en_tubo_recto_tubo_B](../assets/P11/siembra_en_estría_en_tubo_recto_03.jpg)
 **Evidencia:** [Inserta aquí la fotografía autorizada de la realización de la picadura en el medio sólido recto.]<br>
 **Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.<br>
 **Autoría y procedencia:** Propia
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
 
+![Siembra_en_estría_en_tubo_recto_tubo_B](../assets/P11/siembra_en_estría_en_tubo_recto_03.jpg)
 **Evidencia:** [Inserta aquí la fotografía autorizada de la técnica combinada en el agar inclinado.]<br>
 **Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.Se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.<br>
 **Autoría y procedencia:** Propia
