@@ -250,7 +250,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 - **Autoría:** Compartida con tu pareja
 - **Modalidad no realizada:** Modalidad realizada
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
-  ![Proceso_de_centrifugación](../assets/P03/Proceso_de_centrifugación_04.jpg)
+  ![Proceso_de_centrifugación](../assets/P03/proceso_de_centrifugación_04.jpg)
 
 ### Imagen 5 — Campo microscópico teñido con centrifugación
 
