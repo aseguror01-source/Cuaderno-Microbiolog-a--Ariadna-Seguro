@@ -219,6 +219,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 - **Control de seguridad o calidad visible:** Uso de frasco ámbar y presencia de etiquetado identificativo del colorante en el entorno del laboratorio; conviene asegurar etiqueta completa, vigencia y FDS accesible.
 - **Autoría:** Propia
 - **Imagen del alumnado:** [Añadir aquí después de la práctica o escribe «No aplica» si no preparaste la solución.]
+![Prepración_del_colorante](../assets/P03/preparación_del_colorante_01.jpg)
 
 ### Imagen 2 — Proceso de tinción
 
