@@ -246,7 +246,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Interpretación | El medio sólido preparado está destinado al cultivo de microorganismos y permite observar el crecimiento de colonias una vez realizada la siembra. El color amarillento y la solidificación son características compatibles con el aspecto esperado del agar nutritivo. No obstante, para considerar el medio apto para su utilización es necesario confirmar que cumple los requisitos de calidad y esterilidad. |
 | Incidencias y acciones correctoras | No se ha detectado ninguna incidencia. |
 | Ruta de residuos y conservación | Los residuos generados se eliminarán siguiendo el procedimiento normalizado de trabajo (PNT) del laboratorio. Las placas preparadas deberán identificarse y conservarse en las condiciones establecidas para el medio de cultivo, siempre que se haya comprobado su idoneidad. |
-| Estado de entrega | Pendiente de revisión. |
+| Estado de entrega | Entregada |
 
 ---
 
