@@ -176,7 +176,7 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 ### Imagen 3 — Preparación de la disolución de cloruro de bario
 **Archivo previsto:** `../assets/P15/disolucion_cloruro_bario_03.jpg`
 ![Preparación de la disolución de cloruro de bario dihidratado](../assets/P15/disolucion_cloruro_bario_03.jpg)
-- Pie de foto técnico: Etapa de disolución y transferencia cuantitativa de los 0{,}0705\text{ g} de cloruro de bario dihidratado pesados en el vidrio de reloj hacia el vaso de precipitados para su enrase a 6\text{ mL} con agua destilada (arriba), y verificación del volumen de la disolución de ácido sulfúrico al 1\%\text{ (p/v)} mediante pipeteado de precisión en campana/meseta de trabajo junto al frasco ámbar de reactivo (abajo).
+- Pie de foto técnico: Etapa de disolución y transferencia cuantitativa de los 0,0705} de cloruro de bario dihidratado pesados en el vidrio de reloj hacia el vaso de precipitados para su enrase a 6\text{ mL} con agua destilada (arriba), y verificación del volumen de la disolución de ácido sulfúrico al 1\%\text{ (p/v)} mediante pipeteado de precisión en campana/meseta de trabajo junto al frasco ámbar de reactivo (abajo).
 - Autoría y procedencia: Propia
 ### Imagen 4 — Distribución de las disoluciones en los tubos
 **Archivo previsto:** `../assets/P15/distribucion_en_tubos_04.jpg`
