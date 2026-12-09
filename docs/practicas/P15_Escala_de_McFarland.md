@@ -225,13 +225,13 @@ Redacta una interpretación breve y fundamentada:
    La serie se elabora preparando dos disoluciones químicas BaCl2 · 2H2O al 1,175% p/v y H2SO4 al 1% p/v) y mezclando volúmenes variables de ambas en diez tubos hasta alcanzar 10 mL en cada uno, generando un precipitado en suspensión de BaSO4. A diferencia de una dilución seriada usada en técnicas de recuento —donde se transfiere progresivamente una alícuota de una muestra o suspensión anterior a sucesivos volúmenes de diluyente para reducir de forma escalonada su concentración—, aquí cada tubo se prepara directamente a partir de las dos disoluciones de partida según su proporción asignada.
    
 2. **Interpretación.** ¿Qué información aporta el gradiente de turbidez y qué información no aporta sobre microorganismos?
-   [Respuesta]
+   El gradiente de turbidez aporta una referencia visual aproximada de dispersión de luz entre los distintos niveles de la escala. No aporta información sobre viabilidad celular, concentración real de microorganismos, pureza del cultivo, especie presente ni capacidad metabólica o de crecimiento.
    
 3. **Conclusiones.** ¿Por qué es importante que la lista de materiales, las etiquetas y la tabla coincidan en el número de tubos? Explica cómo comprobaste esa correspondencia antes de preparar la serie.
-   [Respuesta]
+   La coincidencia entre materiales, etiquetas y tabla (diez tubos: niveles 0,5 y 1–9) evita confusiones de nivel, errores de volumen y mezclas incorrectas durante la preparación. Esa correspondencia se comprobó antes de distribuir las disoluciones verificando que los diez tubos de 15 mL en la gradilla estuvieran rotulados con los niveles 0,5 y 1–9 en concordancia con las filas de la tabla.
    
 4. **Aprendizaje y transferencia.** Al preparar la disolución de ácido sulfúrico, ¿por qué se añade lentamente el ácido al agua y qué EPI y medidas de control ayudan a prevenir salpicaduras y exposición?
-   [Respuesta]
+   El ácido sulfúrico se añade lentamente al agua (y no a la inversa) porque su disolución/dilución es exotérmica: añadir el ácido sobre agua permite que la mayor masa acuosa absorba y disipe mejor el calor, reduciendo el riesgo de ebullición localizada y salpicaduras violentas. Para prevenir salpicaduras y exposición se emplean guantes resistentes, bata, protección ocular, manipulación cuidadosa sin generar aerosoles, supervisión docente y las medidas/medios de emergencia indicados en la FDS y evaluación de riesgos.
 ---
 
 ## 15. Trazabilidad y entrega
@@ -239,12 +239,12 @@ Redacta una interpretación breve y fundamentada:
 | Elemento | Registro |
 | --- | --- |
 | Código de práctica | P15 |
-| Fecha de entrega | [dd/mm/aaaa] |
-| Enlace o ubicación de las evidencias | [Escribe aquí] |
+| Fecha de entrega | 02/12/2026 |
+| Enlace o ubicación de las evidencias | Imagenes pegadas en el ejercicio 10 |
 | Procedimiento aplicado | Procedimiento específico de P15 |
-| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | [Escribe aquí] |
-| Cloruro de bario dihidratado: identidad, lote y FDS | [Escribe aquí] |
-| Cálculos y fecha de preparación | [Escribe aquí] |
+| Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | Según etiqueta y FDS del envase del laboratorio (base para 110 mL al 1% p/v; lote y FDS del envase del centro) |
+| Cloruro de bario dihidratado: identidad, lote y FDS | Cloruro de bario dihidratado BaCl2 ·  2H2O); lote y FDS según envase del laboratorio |
+| Cálculos y fecha de preparación | 0,0705 g de BaCl2 · 2H2O en 6\text{ mL} (1{,}175\%\text{ p/v}), 110\text{ mL} de \text{H}_2\text{SO}_4 al 1\%\text{ (p/v)} y volúmenes por tubo (10\text{ mL} finales); fecha: 02/12/2026 |
 | Código del lote y niveles preparados | [Escribe aquí] |
 | Incidencias y decisión sobre el producto | [Escribe aquí] |
 | Ruta química de residuos indicada por el centro | [Escribe aquí] |
