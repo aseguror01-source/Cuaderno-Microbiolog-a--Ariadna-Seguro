@@ -150,14 +150,16 @@ Enumera los recursos utilizados y los residuos previstos. Escribe «No aplica» 
 | Material auxiliar no contaminado químicamente (p. ej., papel de mesa limpio) | Residuo según clasificación del centro (no aplica a residuos químicos con bario/ácido) |
 
 **Residuo químico:** las disoluciones y los tubos con bario se entregan al recipiente o circuito químico indicado por el centro. No se vierten al desagüe.
+
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DESPUÉS]
 ### 9.1 Registro de observaciones y cálculos
 Registra los datos de la preparación real realizada. Escribe «No aplica» en configuración de equipos cuando corresponda; no inventes datos que no estén disponibles.
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) |  |
-| Configuración de equipos (si procede) |  |
-| Características del producto o resultado final |  |
+| Cálculos (si procede) | Cloruro de bario dihidratado al 1,175% (p/v) (6 mL): 1,175 g/ 100 mL x 6 mL = 0,0705 g de BaCl2 · 2H2O enrasados a 6 mL con agua destilada (en balanza digital se aprecia lectura de 0,07 g). Ácido sulfúrico al 1 % (p/v) (110 mL): cálculo mediante V1 · C1 =  V2 · C2 (y densidad/riqueza según etiqueta y FDS del reactivo de partida) revisado con el profesorado. Totales para los 10 tubos (10 mL/tubo): 4,55 mL de BaCl2 · 2H2O al 1,175% (p/v) y 95,45 mL de H2SO4 al 1%t (p/v) (niveles 0,5: 0,05 + 9,95mL; 1: 0,1 + 9,9 mL; 2: 0,2 + 9,8 mL; 3: 0,3 + 9,7 mL; 4: 0,4 + 9,6 mL; 5: 0,5 + 9,5 mL; 6: 0,6 + 9,4 mL; 7: 0,7 + 9,3 mL; 8: 0,8 + 9,2 mL}; 9: 0,9 + 9,1 mL) |
+| Configuración de equipos (si procede) | Balanza digital encendida y tarada antes de pesar el sólido; pipeteo con aspirador/cremallera según volumen y homogeneización suave/vórtex según indicación docente |
+| Características del producto o resultado final | Serie de diez tubos de 15 mL identificados con los niveles 0,5 y 1-9 (10 mL por tubo), presentando un gradiente de turbidez blanquecina progresivamente mayor desde el nivel 0,5 (ligera turbidez) hasta el nivel 9 (turbidez elevada) por formación de sulfato de bario en suspensión, sin medición ni atribución de densidades bacterianas |
+
 ## 10. Evidencias visuales
 ### [ALUMNADO · RELLENABLE]
 Incluye fotografías propias de la sesión real solo si el profesorado autoriza su captura. No incluyas rostros ni datos personales. No generes imágenes para representar etapas que no hayas realizado.
@@ -191,8 +193,9 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 ### [ALUMNADO · RELLENABLE]
 | Incidencia, duda o desviación | Riesgo o efecto posible | Acción adoptada | Comunicación al centro | Impacto en el resultado |
 | --- | --- | --- | --- | --- |
-| [Escribe aquí o “No se registraron incidencias”] | [Escribe aquí] | [Escribe aquí] | [Sí / no / no aplica] | [Escribe aquí] |
+| No se registraron incidencias graves durante la preparación. | No existe riesgo o efecto posible | Ninguna acción adoptada | No aplica | Sin impacto negativo en la preparación química realizada ni en el gradiente obtenido. |
 ---
+
 ## 12. Interpretación técnica
 ### [ALUMNADO · RELLENABLE]
 Redacta una interpretación breve y fundamentada:
@@ -200,25 +203,37 @@ Redacta una interpretación breve y fundamentada:
 2. Indica si las etiquetas y los volúmenes registrados permiten relacionar cada tubo con su nivel.
 3. Explica qué limitaciones tiene describir visualmente la turbidez y por qué no equivale a una concentración bacteriana.
 4. Señala cualquier desviación o incidencia que impida considerar completa la preparación.
-[Escribe aquí]
+
+1.El gradiente observado sigue el orden creciente previsto en la tabla desde el nivel 0,5 hasta el 9, a medida que aumenta el volumen añadido de cloruro de bario dihidratado al 1,175 % (p/v) (de 0,05 mL a 0,9 mL) y disminuye correlativamente el de ácido sulfúrico al 1% (p/v) (de 9,95 mL a 9,1 mL), manteniendo los 10 mL finales por tubo y generando mayor dispersión óptica por sulfato de bario.
+2. La rotulación de los diez tubos con sus niveles (0,5 y 1–9) y la distribución según la tabla de volúmenes permiten asociar cada tubo a su composición teórica y nivel de turbidez correspondiente.
+3. La apreciación visual de la turbidez es cualitativa/comparativa y depende de factores como la iluminación, el fondo, la homogeneización y la agudeza visual. Además, al tratarse de una suspensión química de sulfato de bario sin microorganismos, no mide células viables, no informa de pureza ni de estado fisiológico y no equivale a una concentración bacteriana medida.
+4. ​No se produjeron incidencias que invaliden la preparación realizada, quedando únicamente la anotación de los datos de etiqueta/FDS del reactivo y la trazabilidad documental completa conforme al criterio del centro.
+
+
 > **Recordatorio.** En esta práctica no se preparó un inóculo. La serie obtenida no confirma pureza, viabilidad ni número de microorganismos y no debe describirse como una medición bacteriana.
 ---
+
 ## 13. Conclusión
 ### [ALUMNADO · RELLENABLE]
 > Valora razonadamente si la preparación y el gradiente obtenido cumplen el objetivo de elaborar la escala. Apoya tu conclusión en cómo se siguió el procedimiento y en el resultado observado; no repitas cálculos, volúmenes ni registros ya anotados.
 [Escribe aquí]
 ---
+
 ## 14. Reflexión profesional
 ### [ALUMNADO · RELLENABLE]
 1. **Procedimiento.** ¿Cómo se prepara la serie de patrones de esta práctica y en qué se diferencia de una dilución seriada usada en una técnica de recuento?
-   [Respuesta]
+   La serie se elabora preparando dos disoluciones químicas BaCl2 · 2H2O al 1,175% p/v y H2SO4 al 1% p/v) y mezclando volúmenes variables de ambas en diez tubos hasta alcanzar 10 mL en cada uno, generando un precipitado en suspensión de BaSO4. A diferencia de una dilución seriada usada en técnicas de recuento —donde se transfiere progresivamente una alícuota de una muestra o suspensión anterior a sucesivos volúmenes de diluyente para reducir de forma escalonada su concentración—, aquí cada tubo se prepara directamente a partir de las dos disoluciones de partida según su proporción asignada.
+   
 2. **Interpretación.** ¿Qué información aporta el gradiente de turbidez y qué información no aporta sobre microorganismos?
    [Respuesta]
+   
 3. **Conclusiones.** ¿Por qué es importante que la lista de materiales, las etiquetas y la tabla coincidan en el número de tubos? Explica cómo comprobaste esa correspondencia antes de preparar la serie.
    [Respuesta]
+   
 4. **Aprendizaje y transferencia.** Al preparar la disolución de ácido sulfúrico, ¿por qué se añade lentamente el ácido al agua y qué EPI y medidas de control ayudan a prevenir salpicaduras y exposición?
    [Respuesta]
 ---
+
 ## 15. Trazabilidad y entrega
 ### [ALUMNADO · RELLENABLE]
 | Elemento | Registro |
