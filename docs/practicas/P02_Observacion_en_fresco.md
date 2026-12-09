@@ -276,7 +276,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Interpretación | [12.Interpretación técnica](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P02_Observacion_en_fresco.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones correctoras | Observé presencia de burbujas pero limpié el portaobjetos y eche de nuevo la gota. |
 | Ruta de residuos aplicada | Desinfección de material reutilizable con solución desinfectante y eliminación de residuos biologicos según el protocolo del laboratorio. |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregada |
 
 ---
 
