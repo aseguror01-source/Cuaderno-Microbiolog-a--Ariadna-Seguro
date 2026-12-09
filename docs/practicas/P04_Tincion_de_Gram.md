@@ -198,7 +198,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Kit, reactivos y lotes o referencias | Kit de Gram del laboratorio (G3: cristal violeta, Lugol, decolorante, safranina), suero fisiológico estéril y aceite de inmersión. |
 | Controles | Frotis fino y homogéneo, tiempos de tinción/decoloración controlados y lectura nítida sin precipitados a 40x y 100x. |
 | Resultado | [9.1.Registro de observaciones y calculos](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P04_Tincion_de_Gram.md#91-registro-de-observaciones-y-c%C3%A1lculos)  |
-| Interpretación | [12.Comprobación de calidad de la preparación](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P03_Azul_de_metileno.md#91-comprobaci%C3%B3n-de-calidad) |
+| Interpretación | [12.Interpretación técnica](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P04_Tincion_de_Gram.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones correctoras | [11.Comprobación de calidad de la preparación](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P03_Azul_de_metileno.md#91-comprobaci%C3%B3n-de-calidad) |
 | Ruta de residuos aplicada | Líquidos de tinción a residuos químicos; papel de filtro y absorbente a urbanos; material contaminado a biológicos y vidrio a punzocortantes. |
 | Estado de entrega | Pendiente de revisión |
