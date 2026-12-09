@@ -317,7 +317,7 @@ Responde de forma razonada a las cuatro preguntas. Relaciona cada respuesta con 
 | Reactivo y lote o referencia | Azul de metileno. |
 | Controles | [9.1.Comprobación de calidad de la preparación](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P03_Azul_de_metileno.md#91-comprobaci%C3%B3n-de-calidad) |
 | Resultado | [10.Comprobación de calidad de la preparación](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P02_Observacion_en_fresco.md#91-comprobaci%C3%B3n-de-calidad-de-la-preparaci%C3%B3n) |
-| Interpretación | [13.Comprobación de calidad de la preparación](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P02_Observacion_en_fresco.md#91-comprobaci%C3%B3n-de-calidad-de-la-preparaci%C3%B3n) |
+| Interpretación | [13.Comparación_de_la_observacion_en_fresco](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P03_Azul_de_metileno.md#10-comparaci%C3%B3n-con-la-observaci%C3%B3n-en-fresco-alumnado--rellenable--durante-y-despu%C3%A9s) |
 | Incidencias y acciones correctoras | [12.Comprobación de calidad de la preparación](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P02_Observacion_en_fresco.md#91-comprobaci%C3%B3n-de-calidad-de-la-preparaci%C3%B3n) |
 | Ruta de residuos aplicada | ​Vidrio (portaobjetos y cubreobjetos) en contenedor de objetos cortopunzantes; restos de colorante (azul de metileno), muestra y material utilizado gestionados según la ruta de residuos del centro y la FDS del reactivo, con limpieza final del puesto e higiene de manos. |
 | Estado de entrega | Pendiente de revisión |
