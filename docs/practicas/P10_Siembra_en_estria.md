@@ -222,7 +222,7 @@ Uno de los errores más importantes que destacaría sería hacer demasiada presi
 | Interpretación | [12.Interpretación técnica](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P10_Siembra_en_estria.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias, medidas y escalado | [11.Incidencias, errores y medidas correctoras](https://github.com/aseguror01-source/Cuaderno-Microbiolog-a--Ariadna-Seguro/blob/main/docs/practicas/P10_Siembra_en_estria.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante-y-despu%C3%A9s) |
 | Ruta de residuos y estado final de la placa | Esterilización del asa reutilizable a la llama en la ruta de banco autorizada; gestión de los guantes como residuo biológico (si han entrado en contacto con el cultivo) o asimilable a urbano (si no han tenido contacto) según las instrucciones del centro. Estado final de las placas: cerradas e invertidas, sin crecimiento microbiano observado tras la incubación. |
-| Estado de entrega | Pendiente de revisión. |
+| Estado de entrega | Entregada |
 
 ## 16. Fuentes técnicas y documentales
 
