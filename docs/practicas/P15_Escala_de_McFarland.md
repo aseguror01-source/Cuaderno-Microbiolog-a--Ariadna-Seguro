@@ -141,12 +141,14 @@ Los diez tubos requieren en total 4,55 mL de la disolución de cloruro de bario 
 Enumera los recursos utilizados y los residuos previstos. Escribe «No aplica» cuando corresponda. Para los residuos químicos con bario o ácido, sigue la ruta química definida por el centro; no los asignes a otra categoría por defecto.
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental |  |
-| Equipos |  |
-| Reactivos/materiales |  |
+| Instrumental | Diez tubos de ensayo de 15\text{ mL} con cierre/tapones azules, gradilla azul, vasos de precipitados, probeta graduada, pipetas graduadas y de Pasteur, espátula, vidrio de reloj y frasco lavador con agua destilada |
+| Equipos | Balanza digital y sistemas de pipeteo/agitación o vórtex indicados en la sesión |
+| Reactivos/materiales | Cloruro de bario dihidratado (\text{BaCl}_2\cdot 2\text{H}_2\text{O}), ácido sulfúrico (\text{H}_2\text{SO}_4), agua destilada y rotulador/etiquetas de identificación |
 | Residuo previsto | Tipo |
 |---|---|
-|  |  |
+| Sobrantes y tubos con disoluciones que contienen bario (\text{BaSO}_4 / \text{BaCl}_2) y ácido sulfúrico | Residuo químico (ruta química autorizada por el centro; no verter al desagüe) |
+| Material auxiliar no contaminado químicamente (p. ej., papel de mesa limpio) | Residuo según clasificación del centro (no aplica a residuos químicos con bario/ácido) |
+
 **Residuo químico:** las disoluciones y los tubos con bario se entregan al recipiente o circuito químico indicado por el centro. No se vierten al desagüe.
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DESPUÉS]
 ### 9.1 Registro de observaciones y cálculos
