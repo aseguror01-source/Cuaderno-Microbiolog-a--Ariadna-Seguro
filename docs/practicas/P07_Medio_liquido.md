@@ -270,6 +270,6 @@ La balanza se taró antes de pesar y se utilizaron una pipeta graduada y una pro
 | Interpretación | La preparación del BHI se considera correcta si se han utilizado las cantidades adecuadas, se han repartido 50 mL en seis tubos de aproximadamente 8 mL y el medio presenta un aspecto homogéneo. Sin embargo, es necesario comprobar la esterilidad para garantizar que no existe contaminación y que el medio es apto para su uso posterior. |
 | Incidencias y acciones correctoras | NO SE DETECTARON INCIDENCIAS. |
 | Ruta de residuos y conservación | Se conservaron los tubos identificados y cerrados adecuadamente. Los residuos se eliminaron según las normas de gestión de residuos. |
-| Estado de entrega | Entregado |
+| Estado de entrega | Entregada |
 
 ---
