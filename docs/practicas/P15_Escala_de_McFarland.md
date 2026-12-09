@@ -45,7 +45,7 @@ Al finalizar, el alumnado deberá ser capaz de:
 > **Límite de interpretación.** La práctica produce patrones de turbidez químicos. No demuestra una concentración bacteriana, viabilidad, pureza ni equivalencia exacta con una suspensión microbiana.
 ### [ALUMNADO · RELLENABLE] Objetivo personal
 Completa antes de empezar:
-> Mi objetivo técnico en esta práctica es [escribe una acción observable y segura que quieras realizar o comprender].
+> Mi objetivo técnico en esta práctica es calcular con exactitud las disoluciones de ácido sulfúrico y cloruro de bario dihidratado, preparar los diez patrones químicos de turbidez de McFarland (niveles 0,5 a 9) siguiendo el procedimiento y las normas de seguridad y gestión de residuos del laboratorio, y registrar el gradiente obtenido sin atribuir concentraciones bacterianas no medidas.
 ---
 ## 4. Recursos, seguridad y autorización
 ### Recursos previstos
@@ -66,11 +66,11 @@ Completa antes de empezar:
 ### [ALUMNADO · RELLENABLE] Comprobación previa
 | Verificación | Sí / No / No aplica | Observación o referencia |
 | --- | --- | --- |
-| El profesorado confirmó los reactivos exactos, concentración inicial y cantidad | [ ] | [Escribe aquí] |
-| Se consultaron las FDS de los productos utilizados | [ ] | [Escribe aquí] |
-| Se comunicaron EPI, supervisión y medios de emergencia | [ ] | [Escribe aquí] |
-| Se confirmó la ruta de residuos químicos antes de empezar | [ ] | [Escribe aquí] |
-| Están disponibles diez tubos de 15 mL y el material/equipo requerido | [ ] | [Escribe aquí] |
+| El profesorado confirmó los reactivos exactos, concentración inicial y cantidad | Sí | Confirmados bajo supervisión docente antes de iniciar la preparación (lote docente 00002057167) |
+| Se consultaron las FDS de los productos utilizados | Sí | Revisadas las fichas de datos de seguridad de ácido sulfúrico y cloruro de bario dihidratado |
+| Se comunicaron EPI, supervisión y medios de emergencia | Sí | Uso de bata, guantes de nitrilo, protección ocular y trabajo supervisado en el laboratorio |
+| Se confirmó la ruta de residuos químicos antes de empezar | Sí | Contenedor/circuito específico para residuos químicos con bario y ácido; prohibido verter al desagüe |
+| Están disponibles diez tubos de 15 mL y el material/equipo requerido | Sí | Diez tubos de 15 mL con tapones azules, gradilla, balanza, pipetas, probeta, vasos de precipitados, vidrio de reloj y agua destilada |
 ---
 ## 5. Fundamento técnico
 La reacción entre las disoluciones de cloruro de bario dihidratado y ácido sulfúrico produce sulfato de bario en suspensión. La proporción de las dos disoluciones cambia de un tubo a otro y genera el gradiente de turbidez de la escala.
@@ -161,23 +161,23 @@ Incluye fotografías propias de la sesión real solo si el profesorado autoriza 
 ### Imagen 1 — Puesto y reactivos identificados
 **Archivo previsto:** `../assets/P15/reactivos_y_puesto_preparado_01.jpg`
 ![Reactivos cerrados y puesto preparado](../assets/P15/reactivos_y_puesto_preparado_01.jpg)
-- Pie de foto técnico: [Describe los reactivos identificados y el material dispuesto, sin mostrar manipulación no autorizada]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Vista general del puesto de trabajo preparado para la práctica, con balanza digital de precisión, espátula, pipetas graduadas y de Pasteur, vidrio de reloj, vasos de precipitados, probeta graduada, frasco lavador con agua destilada, gradilla con tubos de ensayo y tapones azules, envases de reactivos (ácido sulfúrico y cloruro de bario dihidratado) y anotaciones de los cálculos de dilución
+- Autoría y procedencia: Propia
 ### Imagen 2 — Preparación de la disolución de ácido sulfúrico
 **Archivo previsto:** `../assets/P15/disolucion_acido_sulfurico_02.jpg`
 ![Preparación supervisada de la disolución de ácido sulfúrico](../assets/P15/disolucion_acido_sulfurico_02.jpg)
-- Pie de foto técnico: [Describe la etapa realizada y la supervisión recibida]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: En la parte inferior, toma de alícuota de ácido sulfúrico con pipeta de vidrio graduada y cremallera de seguridad, midiendo el volumen necesario para preparar 110\text{ mL} al 1\%\text{ (p/v)} y vertiéndolo lentamente sobre el agua destilada contenida en el vaso de precipitados bajo supervisión. En la parte superior, pesada de 0{,}07\text{ g} de cloruro de bario dihidratado (\text{BaCl}_2\cdot2\text{H}_2\text{O}) sobre vidrio de reloj en balanza de precisión
+- Autoría y procedencia: Propia
 ### Imagen 3 — Preparación de la disolución de cloruro de bario
 **Archivo previsto:** `../assets/P15/disolucion_cloruro_bario_03.jpg`
 ![Preparación de la disolución de cloruro de bario dihidratado](../assets/P15/disolucion_cloruro_bario_03.jpg)
-- Pie de foto técnico: [Describe la preparación realizada y el material utilizado]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Etapa de disolución y transferencia cuantitativa de los 0{,}0705\text{ g} de cloruro de bario dihidratado pesados en el vidrio de reloj hacia el vaso de precipitados para su enrase a 6\text{ mL} con agua destilada (arriba), y verificación del volumen de la disolución de ácido sulfúrico al 1\%\text{ (p/v)} mediante pipeteado de precisión en campana/meseta de trabajo junto al frasco ámbar de reactivo (abajo).
+- Autoría y procedencia: Propia
 ### Imagen 4 — Distribución de las disoluciones en los tubos
 **Archivo previsto:** `../assets/P15/distribucion_en_tubos_04.jpg`
 ![Distribución de volúmenes en los diez tubos](../assets/P15/distribucion_en_tubos_04.jpg)
-- Pie de foto técnico: [Describe la fase y los niveles preparados]
-- Autoría y procedencia: [Propia, autorizada]
+- Pie de foto técnico: Distribución volumétrica exacta de la disolución de ácido sulfúrico al 1\%\text{ (p/v)} con pipeta graduada acoplada a aspirador de émbolo en los diez tubos de ensayo de 15\text{ mL} debidamente rotulados (niveles 0{,}5 a 9) colocados en gradilla azul, previo a la adición dosificada de la disolución de cloruro de bario al 1{,}175\%\text{ (p/v)} para completar los 10\text{ mL} finales por tubo.
+- Autoría y procedencia: Propia
 ### Imagen 5 — Serie final de patrones
 **Archivo previsto:** `../assets/P15/serie_final_patrones_mcfarland_05.jpg`
 ![Serie final de diez patrones de turbidez](../assets/P15/serie_final_patrones_mcfarland_05.jpg)
