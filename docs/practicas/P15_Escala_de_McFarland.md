@@ -244,9 +244,9 @@ Redacta una interpretación breve y fundamentada:
 | Procedimiento aplicado | Procedimiento específico de P15 |
 | Ácido sulfúrico: concentración inicial, base/unidad, lote y FDS | Según etiqueta y FDS del envase del laboratorio (base para 110 mL al 1% p/v; lote y FDS del envase del centro) |
 | Cloruro de bario dihidratado: identidad, lote y FDS | Cloruro de bario dihidratado BaCl2 ·  2H2O); lote y FDS según envase del laboratorio |
-| Cálculos y fecha de preparación | 0,0705 g de BaCl2 · 2H2O en 6\text{ mL} (1{,}175\%\text{ p/v}), 110\text{ mL} de \text{H}_2\text{SO}_4 al 1\%\text{ (p/v)} y volúmenes por tubo (10\text{ mL} finales); fecha: 02/12/2026 |
-| Código del lote y niveles preparados | [Escribe aquí] |
-| Incidencias y decisión sobre el producto | [Escribe aquí] |
-| Ruta química de residuos indicada por el centro | [Escribe aquí] |
-| Autoevaluación | [Logrado / en proceso / necesito revisión] |
+| Cálculos y fecha de preparación | 0,0705 g de BaCl2 · 2H2O en 6 mL (1,175% p/v), 110 mL de H2SO4 al 1% (p/v) y volúmenes por tubo (10 mL finales); fecha: 02/12/2026 |
+| Código del lote y niveles preparados | Lote docente 00002057167; niveles 0,5 y 1–9 (10 tubos) |
+| Incidencias y decisión sobre el producto | Sin incidencias invalidantes; serie válida como referencia química de turbidez conforme a P15 |
+| Ruta química de residuos indicada por el centro | Recogida mediante la ruta química autorizada por el centro para residuos con bario y ácido (sin vertido al desagüe) |
+| Autoevaluación | En proceso (en nuestro grupo la tenemos que terminar) |
 ---
