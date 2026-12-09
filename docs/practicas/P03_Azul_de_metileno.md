@@ -229,6 +229,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 - **Medida de seguridad o calidad que demuestra:** Rotulación del portaobjetos sin datos personales y cobertura con cubreobjetos de forma compacta en la zona de observación.
 - **Autoría:** Propia
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+  ![Proceso_de_tinción](../assets/P03/proceso_de_tinción_02.jpg)
 
 ### Imagen 3 — Campo microscópico teñido sin centrifugación
 
@@ -238,6 +239,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 - **Rasgo observado y limitación:** Se distinguen cúmulos intensamente coloreados con buen contraste frente al fondo, pero no es posible identificar organismos ni determinar su naturaleza exacta solo con esta tinción (puede haber agregados o precipitados de colorante). 
 - **Autoría:** Propia
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+  ![Campo_microscópico_teñido_sin_centrifugación](../assets/P03/Campo_microscópico_teñido_sin_centrifugación_03.jpg)
 
 ### Imagen 4 — Proceso de centrifugación
 
@@ -248,6 +250,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 - **Autoría:** Compartida con tu pareja
 - **Modalidad no realizada:** Modalidad realizada
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+  ![Proceso_de_centrifugación](../assets/P03/Proceso_de_centrifugación_04.jpg)
 
 ### Imagen 5 — Campo microscópico teñido con centrifugación
 
@@ -258,6 +261,7 @@ Resume qué aportó la tinción a la observación y qué información debe inter
 - **Autoría:** Propia
 - **Modalidad no realizada:** Modalidad realizada
 - **Imagen del alumnado:** [Añadir aquí después de la práctica.]
+  ![Campo_microscópico_teñido_con_centrifugación](../assets/P03/Campo_microscópico_teñido_con_centrifugación_05.jpg)
 
 ## 12. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
