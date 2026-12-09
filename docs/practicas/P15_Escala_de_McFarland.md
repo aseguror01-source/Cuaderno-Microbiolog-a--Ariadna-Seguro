@@ -23,13 +23,13 @@ student_completion: "Individual o por pareja, según la organización del grupo"
 ### [ALUMNADO · RELLENABLE] Datos de realización
 | Campo | Registro del alumnado |
 | --- | --- |
-| Nombre y apellidos | [Escribe aquí] |
-| Grupo / pareja de trabajo | [Escribe aquí] |
-| Fecha de realización | [dd/mm/aaaa] |
+| Nombre y apellidos | Ariadna Seguro Ruiz |
+| Grupo / pareja de trabajo | G3; Miriam García y Paula Escobar |
+| Fecha de realización | 02/12/2026 |
 | Fecha de preparación | [dd/mm/aaaa] |
-| Rol desempeñado | [Cálculos / preparación de disoluciones / distribución en tubos / registro] |
+| Rol desempeñado | [Cálculos, preparación de disoluciones, distribución en tubos y registro |
 | Modalidad | Preparación real en el laboratorio docente |
-| Código del lote docente | [Escribe aquí, sin datos personales] |
+| Código del lote docente | 00002057167 |
 ---
 ## 2. Resumen
 En esta práctica prepararás en el laboratorio docente diez patrones de turbidez a partir de cloruro de bario dihidratado y ácido sulfúrico diluido, siguiendo la tabla y los pasos indicados. Calcularás y prepararás las dos disoluciones, distribuirás sus volúmenes en diez tubos y registrarás el gradiente obtenido. Es una práctica real de preparación química: no prepararás ni medirás una suspensión bacteriana. La turbidez resultante es una referencia aproximada y no una concentración medida de microorganismos.
