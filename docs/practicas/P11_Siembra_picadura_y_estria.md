@@ -257,25 +257,28 @@ Incluye fotografías propias de la práctica real solo si su captura está autor
 
 ### Imagen 4 — Siembra en picadura y estría (tubo C)
 
-![Siembra_en_estría_en_tubo_recto_tubo_B](../assets/P11/siembra_en_estría_en_tubo_recto_03.jpg)
+![Siembra_en_picadura_y_estría_tubo_C](../assets/P11/Siembra_en_picadura_y_estría_tubo_C_04.jpg)
 **Evidencia:** [Inserta aquí la fotografía autorizada de la técnica combinada en el agar inclinado.]<br>
 **Pie de foto técnico:** Con mucho cuidado se introduce el inóculo con la picadura lo más centrada posible y sin tocar las paredes ni el fondo del tubo. Al sacarlo intetat seguir la misma trayectoria de entrada, para no romper el agar.Se va subiendo con movimiento zigzag hacia arriba, con cuidado de no romper el agar.<br>
 **Autoría y procedencia:** Propia
 
 ### Imagen 5 — Resultado tras incubación de la siembra en estría (tubo A)
 
+![Resultado_tras_incubación_de_la_siembra_en_estría_tubo_A](../assets/P11/Resultado_tras_incubación_de_la_siembra_en_estría_tubo_A_05.jpg)
 **Evidencia:** [Inserta aquí la fotografía autorizada del tubo A tras la incubación indicada.]<br>
 **Pie de foto técnico:** Se observa el crecimiento en forma de estrías.<br>
 **Qué demuestra y qué no permite concluir:** Se observa el crecimiento en forma de estrías.
 
 ### Imagen 6 — Resultado tras incubación de la siembra en picadura (tubo B)
 
+![Resultado_tras_incubación_de_la_siembra_en_picadura_tubo_B](../assets/P11/Resultado_tras_incubación_de_la_siembra_en_picadura_tubo_B_06.jpg)
 **Evidencia:** [Inserta aquí la fotografía autorizada del tubo B tras la incubación indicada.]<br>
 **Pie de foto técnico:** Se observa el crecimiento de la bacteria en el lugar donde se realizo la picadura.<br>
 **Qué demuestra y qué no permite concluir:** Crecimiento de bacterias en picadura.
 
 ### Imagen 7 — Resultado tras incubación de la siembra en picadura y estría (tubo C)
 
+![Resultado_tras_incubación_de_la_siembra_en_estría_tubo_C](../assets/P11/Resultado_tras_incubación_de_la_siembra_en_picadura_y_estría_tubo_C_07.jpg)
 **Evidencia:** [Inserta aquí la fotografía autorizada del tubo C tras la incubación indicada.]<br>
 **Pie de foto técnico:** Se observa crecimiento tanto en la picadura como en las estrías que se realizan posteriormente al sacar la picadura.<br>
 **Qué demuestra y qué no permite concluir:** Crecimiento de bacterias en picadura
